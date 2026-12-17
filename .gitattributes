@@ -1,0 +1,12 @@
+# Normalize line endings of text files
+* text=auto
+
+# Binary assets: never change their line endings
+*.fbx binary
+*.wav binary
+*.png binary
+*.exr binary
+*.ttf binary
+
+# Baked lighting data is over GitHub's 100 MB file limit, so it is stored in Git LFS
+LightingData.asset filter=lfs diff=lfs merge=lfs -text
