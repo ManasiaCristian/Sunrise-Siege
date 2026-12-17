@@ -37,11 +37,10 @@ The island was built with a custom Unity editor tool (**Tools → Hex Grid Place
 2. Open the project with **Unity 6000.2.0b3** (Universal Render Pipeline).
 3. Open `Assets/Scenes/Menu.unity` and press Play.
 
-The day and night sky comes from the free **Simple Sky** package on the Unity Asset Store. Its license doesn't allow sharing it in a public repository, so it isn't included here. Import it from the Asset Store to restore the sky.
-
 ## Credits
 
 - 3D models: [KayKit](https://kaylousberg.com) by Kay Lousberg (CC0)
+- Sky and clouds: Simple Sky (Unity Asset Store)
 - Music: Cosmin Mirza
 - State machine library: [UnityHFSM](https://github.com/Inspiaaa/UnityHFSM) by Inspiaaa (MIT)
 - Outline shader helpers: [UnityURPToonLitShaderExample](https://github.com/ColinLeung-NiloCat/UnityURPToonLitShaderExample) by ColinLeung-NiloCat (MIT)
